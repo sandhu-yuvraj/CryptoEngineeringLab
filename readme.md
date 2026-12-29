@@ -96,3 +96,5 @@ Running the script automatically executes:
 3. **Tampering experiment:** Modifying a single transaction and showing that the Merkle Root changes completely.
 4. **Non-member experiment:** Attempting to verify a transaction not in the original list (returns `False`).
 5. **Edge-case tests:** Single-transaction and empty-list behavior.
+
+### Made by Yuvraj Singh Sandhu (26MI10111)
