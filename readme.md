@@ -1,4 +1,4 @@
-# Kharagpur Blockchain Society — Core Team Selection
+# Crypto Engineering Lab
 
 This repository contains my submissions for all three tasks of the **Kharagpur Blockchain Society (KBS)** Core Team Selection process.
 
